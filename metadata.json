@@ -1,0 +1,5 @@
+{
+  "name": "مهذب الأسانيد",
+  "description": "An AI-powered tool to simplify Hadith text by removing the chain of narrators (Isnad) and merging similar narrations while preserving the source and the content (Matn).",
+  "requestFramePermissions": []
+}
